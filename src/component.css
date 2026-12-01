@@ -1,0 +1,57 @@
+
+.profil {
+    background-color: #f4f4f4;
+    padding: 25px;
+    margin: 15px;
+}
+
+#titre-pro {
+    color: palevioletred;
+    font-size: 30px;
+    text-align: center;
+}
+
+#prg-pro {
+    color: black;
+    font-size: 14px;
+    text-align: center;
+}
+
+.prof-det {
+    margin-bottom: 20px;
+}
+
+.prof-go {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.detail {
+    padding: 20px;
+    background-color: palevioletred;
+    text-align: center;
+}
+
+.detail-img {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+}
+
+.generale,
+.other {
+    padding: 25px;
+    margin: 0;
+    background-color: palevioletred;
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .prof-go {
+        flex-direction: column;
+    }
+}

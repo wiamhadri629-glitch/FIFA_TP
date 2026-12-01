@@ -1,0 +1,4 @@
+export const ADD_POTION = "ADD_POTION";
+export const DELETE_POTION = "DELETE_POTION";
+export const TOGGLE_FAVORITE = "TOGGLE_FAVORITE";
+export const RESET_POTION = "RESET_POTION";
